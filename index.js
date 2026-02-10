@@ -23,6 +23,12 @@ else if(percentage>=40 && percentage<=50)
     console.log("Grade E");
 else if(percentage>=1 && percentage<=39)
     console.log("Grade Fail");
+else if(percentage>=1 && percentage<=39)
+    console.log("Grade Fail");
+else if(percentage>=90 && percentage<=95)
+    console.log("Grade a++");
+else if(percentage>=90 && percentage<=95)
+    console.log("Grade a++");
 else console.log("technical error")
 
 require("./else-if")
